@@ -1,0 +1,14 @@
+﻿  Window.cpp
+C:\Users\ktc\Documents\VSCode\スピキデルジバセヨ\チョワヨ\イジメヌンデ\アーウ‼\DirectX\DirectX\Window.cpp(12,19): error C2065: 'WindowProc': 定義されていない識別子です。
+C:\Users\ktc\Documents\VSCode\スピキデルジバセヨ\チョワヨ\イジメヌンデ\アーウ‼\DirectX\DirectX\Window.cpp(14,21): error C2440: '=': 'const char [11]' から 'LPCWSTR' に変換できません。
+      C:\Users\ktc\Documents\VSCode\スピキデルジバセヨ\チョワヨ\イジメヌンデ\アーウ‼\DirectX\DirectX\Window.cpp(14,21):
+      指示された型は関連がありません。変換には reinterpret_cast、C スタイル キャストまたはかっこで囲まれた関数スタイル キャストが必要です。
+  
+C:\Users\ktc\Documents\VSCode\スピキデルジバセヨ\チョワヨ\イジメヌンデ\アーウ‼\DirectX\DirectX\Window.cpp(20,14): error C2664: 'HWND CreateWindowExW(DWORD,LPCWSTR,LPCWSTR,DWORD,int,int,int,int,HWND,HMENU,HINSTANCE,LPVOID)': 引数 2 を 'const char [11]' から 'LPCWSTR' へ変換できません。
+      C:\Users\ktc\Documents\VSCode\スピキデルジバセヨ\チョワヨ\イジメヌンデ\アーウ‼\DirectX\DirectX\Window.cpp(20,14):
+      指示された型は関連がありません。変換には reinterpret_cast、C スタイル キャストまたはかっこで囲まれた関数スタイル キャストが必要です。
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\winuser.h(4443,1):
+      'CreateWindowExW' の宣言を確認してください
+      C:\Users\ktc\Documents\VSCode\スピキデルジバセヨ\チョワヨ\イジメヌンデ\アーウ‼\DirectX\DirectX\Window.cpp(20,14):
+      引数リスト '(long, const char [11], const char [8], long, int, int, int, int, int, int, HINSTANCE, int)' を一致させようとしているとき
+  
