@@ -1,55 +1,50 @@
-#include <Windows.h>
-
-int WINAPI WinMain
-(
-	HINSTANCE hInstance,
-	HINSTANCE hPrevInstance,
-	LPSTR lpComdLine,
-	int nComdShow
-)
+#include "window.h"
+namespace 
+{
+	LRESULT CALLBACK WindowProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam)
+	{
+		switch (msg) 
+		{
+			case WM_DESTROY:
+				PostQuitMessage(0);
+				return 0;
+		}
+		return DefWindowProc(hwnd, msg, wParam, lParam);
+	}
+}
+[[nodiscard]] HRESULT Window::create(HINSTANCE instance, int width, int height, std::string_view name)noexcept
 {
 	WNDCLASS wc{};
-	wc.lpfnWndProc = WindowProc;           // ウィンドウプロシージャを指定
-	wc.hInstance = hInstance;              // アプリケーションインスタンス
-	wc.lpszClassName = "GameWindow";      // ウィンドウクラス名
-	wc.hCursor = LoadCursor(NULL, IDC_ARROW);  // マウスカーソル
-	wc.hbrBackground = (HBRUSH)(COLOR_WINDOW + 1);  // 背景色
+	wc.lpfnWndProc = WindowProc;
+	wc.hInstance = instance;
+	wc.lpszClassName = name.data();
+	wc.hCursor = LoadCursor(nullptr, IDC_ARROW);
+	wc.hbrBackground = (HBRUSH)GetStockObject(BLACK_BRUSH);
 
-	RegisterClass(&wc);  // Windowsに登録
+	RegisterClass(&wc);
 
-	HWND hwnd = CreateWindow
-	(
-		"GameWindow",
-		"My Game",
-		WS_OVERLAPPEDWINDOW,
-		CW_USEDEFAULT, CW_USEDEFAULT,
-		800, 600,
-		NULL, NULL,
-		hInstance, NULL
-	);
-
-	MSG msg{};
-	while (GetMessage(&msg, NULL, 0, 0))
+	handle_ = CreateWindow(wc.lpszClassName, wc.lpszClassName,
+		WS_OVERLAPPEDWINDOW, CW_USEDEFAULT, CW_USEDEFAULT, width, height,
+		nullptr, nullptr, instance, nullptr);
+	if (!handle_)
 	{
+		return E_FAIL;
+	}
+	ShowWindow(handle_,SW_SHOW);
+	UpdateWindow(handle_);
+	return S_OK;
+}
+[[nodiscard]] bool Window::messageLoop()const noexcept
+{
+	MSG msg{};
+	while (PeekMessage(&msg, nullptr, 0, 0, PM_REMOVE))
+	{
+		if (msg.message == WM_QUIT)
+		{
+			return false;
+		}
 		TranslateMessage(&msg);
 		DispatchMessage(&msg);
 	}
-	return 0;
-}
-LRESULT CALLBACK WindowProc(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lParam)
-{
-	switch (uMsg)
-	{
-	case WM_DESTROY:  // ×ボタンが押された時
-		PostQuitMessage(0);  // 「アプリを終了します」とWindowsに通知
-		return 0;
-	case WM_PAINT:    // ウィンドウの再描画が必要な時
-		// 画面を更新する処理をここに書く
-		return 0;
-	case WM_KEYDOWN:  // キーが押された時
-		// キー入力の処理をここに書く
-		return 0;
-	}
-	// 自分で処理しないメッセージはWindowsに任せる
-	return DefWindowProc(hwnd, uMsg, wParam, lParam);
+	return true;
 }
