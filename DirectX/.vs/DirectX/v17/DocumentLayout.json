@@ -1,14 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\ktc\\Documents\\VSCode\\\u30B9\u30D4\u30AD\u30C7\u30EB\u30B8\u30D0\u30BB\u30E8\\\u30C1\u30E7\u30EF\u30E8\\\u30A4\u30B8\u30E1\u30CC\u30F3\u30C7\\\u30A2\u30FC\u30A6\u203C\\DirectX\\",
+  "WorkspaceRootPath": "C:\\Users\\ktc\\Documents\\GitHub\\11-21\\DirectX\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C659860D-E44A-43E7-97CB-4BCDAC3ECCAB}|DirectX\\DirectX.vcxproj|C:\\Users\\ktc\\Documents\\VSCode\\\u30B9\u30D4\u30AD\u30C7\u30EB\u30B8\u30D0\u30BB\u30E8\\\u30C1\u30E7\u30EF\u30E8\\\u30A4\u30B8\u30E1\u30CC\u30F3\u30C7\\\u30A2\u30FC\u30A6\u203C\\DirectX\\DirectX\\Initialize.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{C659860D-E44A-43E7-97CB-4BCDAC3ECCAB}|DirectX\\DirectX.vcxproj|solutionrelative:DirectX\\Initialize.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{C659860D-E44A-43E7-97CB-4BCDAC3ECCAB}|DirectX\\DirectX.vcxproj|C:\\Users\\ktc\\Documents\\GitHub\\11-21\\DirectX\\DirectX\\window.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C659860D-E44A-43E7-97CB-4BCDAC3ECCAB}|DirectX\\DirectX.vcxproj|solutionrelative:DirectX\\window.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C659860D-E44A-43E7-97CB-4BCDAC3ECCAB}|DirectX\\DirectX.vcxproj|C:\\Users\\ktc\\Documents\\VSCode\\\u30B9\u30D4\u30AD\u30C7\u30EB\u30B8\u30D0\u30BB\u30E8\\\u30C1\u30E7\u30EF\u30E8\\\u30A4\u30B8\u30E1\u30CC\u30F3\u30C7\\\u30A2\u30FC\u30A6\u203C\\DirectX\\DirectX\\Window.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{C659860D-E44A-43E7-97CB-4BCDAC3ECCAB}|DirectX\\DirectX.vcxproj|solutionrelative:DirectX\\Window.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{C659860D-E44A-43E7-97CB-4BCDAC3ECCAB}|DirectX\\DirectX.vcxproj|C:\\Users\\ktc\\Documents\\GitHub\\11-21\\DirectX\\DirectX\\window.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C659860D-E44A-43E7-97CB-4BCDAC3ECCAB}|DirectX\\DirectX.vcxproj|solutionrelative:DirectX\\window.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C659860D-E44A-43E7-97CB-4BCDAC3ECCAB}|DirectX\\DirectX.vcxproj|C:\\Users\\ktc\\Documents\\GitHub\\11-21\\DirectX\\DirectX\\entry.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C659860D-E44A-43E7-97CB-4BCDAC3ECCAB}|DirectX\\DirectX.vcxproj|solutionrelative:DirectX\\entry.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,32 +22,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Initialize.cpp",
-              "DocumentMoniker": "C:\\Users\\ktc\\Documents\\VSCode\\\u30B9\u30D4\u30AD\u30C7\u30EB\u30B8\u30D0\u30BB\u30E8\\\u30C1\u30E7\u30EF\u30E8\\\u30A4\u30B8\u30E1\u30CC\u30F3\u30C7\\\u30A2\u30FC\u30A6\u203C\\DirectX\\DirectX\\Initialize.cpp",
-              "RelativeDocumentMoniker": "DirectX\\Initialize.cpp",
-              "ToolTip": "C:\\Users\\ktc\\Documents\\VSCode\\\u30B9\u30D4\u30AD\u30C7\u30EB\u30B8\u30D0\u30BB\u30E8\\\u30C1\u30E7\u30EF\u30E8\\\u30A4\u30B8\u30E1\u30CC\u30F3\u30C7\\\u30A2\u30FC\u30A6\u203C\\DirectX\\DirectX\\Initialize.cpp",
-              "RelativeToolTip": "DirectX\\Initialize.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAiAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "entry.cpp",
+              "DocumentMoniker": "C:\\Users\\ktc\\Documents\\GitHub\\11-21\\DirectX\\DirectX\\entry.cpp",
+              "RelativeDocumentMoniker": "DirectX\\entry.cpp",
+              "ToolTip": "C:\\Users\\ktc\\Documents\\GitHub\\11-21\\DirectX\\DirectX\\entry.cpp",
+              "RelativeToolTip": "DirectX\\entry.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-21T07:08:59.832Z",
+              "WhenOpened": "2026-11-28T06:17:42.543Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Window.cpp",
-              "DocumentMoniker": "C:\\Users\\ktc\\Documents\\VSCode\\\u30B9\u30D4\u30AD\u30C7\u30EB\u30B8\u30D0\u30BB\u30E8\\\u30C1\u30E7\u30EF\u30E8\\\u30A4\u30B8\u30E1\u30CC\u30F3\u30C7\\\u30A2\u30FC\u30A6\u203C\\DirectX\\DirectX\\Window.cpp",
-              "RelativeDocumentMoniker": "DirectX\\Window.cpp",
-              "ToolTip": "C:\\Users\\ktc\\Documents\\VSCode\\\u30B9\u30D4\u30AD\u30C7\u30EB\u30B8\u30D0\u30BB\u30E8\\\u30C1\u30E7\u30EF\u30E8\\\u30A4\u30B8\u30E1\u30CC\u30F3\u30C7\\\u30A2\u30FC\u30A6\u203C\\DirectX\\DirectX\\Window.cpp",
-              "RelativeToolTip": "DirectX\\Window.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Title": "window.h",
+              "DocumentMoniker": "C:\\Users\\ktc\\Documents\\GitHub\\11-21\\DirectX\\DirectX\\window.h",
+              "RelativeDocumentMoniker": "DirectX\\window.h",
+              "ToolTip": "C:\\Users\\ktc\\Documents\\GitHub\\11-21\\DirectX\\DirectX\\window.h",
+              "RelativeToolTip": "DirectX\\window.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-28T06:16:52.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "window.cpp",
+              "DocumentMoniker": "C:\\Users\\ktc\\Documents\\GitHub\\11-21\\DirectX\\DirectX\\window.cpp",
+              "RelativeDocumentMoniker": "DirectX\\window.cpp",
+              "ToolTip": "C:\\Users\\ktc\\Documents\\GitHub\\11-21\\DirectX\\DirectX\\window.cpp",
+              "RelativeToolTip": "DirectX\\window.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-21T06:53:07.884Z",
+              "WhenOpened": "2026-11-28T06:16:40.874Z",
               "EditorCaption": ""
             }
           ]
