@@ -13,13 +13,27 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="ソース ファイル\entry">
+      <UniqueIdentifier>{61e3c927-79d9-44bb-8d8f-e47d522be03d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\window">
+      <UniqueIdentifier>{ea113c3c-14d0-4b78-8f60-6bb9be85a02a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\directx">
+      <UniqueIdentifier>{3cff854d-ac71-42a6-a206-2e0d61c3f29c}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Window.cpp">
-      <Filter>ソース ファイル</Filter>
+    <ClCompile Include="window.cpp">
+      <Filter>ソース ファイル\window</Filter>
     </ClCompile>
-    <ClCompile Include="Initialize.cpp">
-      <Filter>ソース ファイル</Filter>
+    <ClCompile Include="entry.cpp">
+      <Filter>ソース ファイル\entry</Filter>
     </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="window.h">
+      <Filter>ソース ファイル\window</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
